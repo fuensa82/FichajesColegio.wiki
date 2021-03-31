@@ -22,3 +22,17 @@ y añadir lo siguiente:
 `@xset -dpms`
 
 ### 3. Aplicación para que desaparezca el ratón de la pantalla al no moverlo
+
+### 4. Driver pantalla 3,5'
+Clonar el proyecto de GitHub siguiente:
+
+``git clone https://github.com/waveshare/LCD-show.git``
+
+### 5. Teclado para pantalla
+
+``sudo apt-get install matchbox-keyboard``
+
+### 6. Cambiar puerto mysql
+Editar el fichero my.cnf o el 50-server.cnf
+
+`/etc/mysql/mariadb.conf.d/50-server.cnf`
