@@ -10,7 +10,7 @@ Añadir el comando que abrirá la aplicación. Por ejemplo:
 
 `java -cp /home/pi/Fichajes/FichajesNV.jar com.iteku.fichajes.PantallaFichajesConLogo > /home/pi/Fichajes/log.txt`
 
-2. Hacer que no se apague nunca la pantalla.
+### 2. Hacer que no se apague nunca la pantalla.
 Editar el fichero:
 
 `/etc/xdg/lxsession/LXDE-pi/autostart`
@@ -21,4 +21,4 @@ y añadir lo siguiente:
 `@xset s off`
 `@xset -dpms`
 
-3. Aplicación para que desaparezca el ratón de la pantalla al no moverlo
+### ## 3. Aplicación para que desaparezca el ratón de la pantalla al no moverlo
