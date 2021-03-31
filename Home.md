@@ -21,4 +21,4 @@ y añadir lo siguiente:
 `@xset s off`
 `@xset -dpms`
 
-### ## 3. Aplicación para que desaparezca el ratón de la pantalla al no moverlo
+### 3. Aplicación para que desaparezca el ratón de la pantalla al no moverlo
